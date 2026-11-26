@@ -1,6 +1,6 @@
 # Presley Gonçalves
 
-**Desenvolvedor Backend & Full Stack | Go · TypeScript · Node.js · React**
+**Desenvolvedor Backend & Full Stack | Go · TypeScript · Java · React**
 
 Construo produtos SaaS, APIs e aplicações web com foco em segurança, regras de negócio, qualidade de código e experiência do usuário.
 
@@ -11,10 +11,13 @@ Construo produtos SaaS, APIs e aplicações web com foco em segurança, regras d
 ## Sobre mim
 
 - Desenvolvedor de software com atuação em aplicações e produtos digitais.
-- Backend com **Go, Node.js, TypeScript, APIs REST e PostgreSQL**.
-- Frontend com **React, Next.js e Tailwind CSS**.
+- Frontend com **React, Next.js, TypeScript, JavaScript, HTML, CSS e Tailwind CSS**.
+- Backend com **Go (Gin e GORM), Node.js, NestJS, Java (Spring Boot) e Python**.
+- Desenvolvimento e integração de **APIs REST e GraphQL**.
+- Dados com **PostgreSQL, SQL, Prisma e Supabase**.
+- Infraestrutura e versionamento com **Docker, Kubernetes, Linux, Git e GitHub**.
+- Engenharia orientada por **SOLID, Clean Code, testes automatizados, CI e documentação de arquitetura**.
 - Experiência prática com **SaaS multi-tenant, RBAC, autenticação, integrações e processamento transacional**.
-- Qualidade com **testes automatizados, CI, Docker, OpenAPI e documentação de arquitetura**.
 - Graduando em Análise e Desenvolvimento de Sistemas.
 - **Aberto a oportunidades Backend e Full Stack.**
 
@@ -33,17 +36,20 @@ Todos os projetos acima incluem documentação de execução; os principais usam
 
 ## Stack principal
 
-**Backend:** Go · Node.js · TypeScript · REST · WebSockets  
-**Frontend:** React · Next.js · Tailwind CSS  
-**Dados e infraestrutura:** PostgreSQL · Supabase · Docker · S3/MinIO · GitHub Actions  
-**Engenharia:** arquitetura multi-tenant · autenticação e autorização · testes · segurança · documentação
+**Frontend:** React · Next.js · TypeScript · JavaScript · HTML · CSS · Tailwind CSS  
+**Backend:** Go (Gin e GORM) · Node.js · NestJS · Java (Spring Boot) · Python  
+**APIs e integrações:** REST · GraphQL · WebSockets  
+**Banco de dados:** PostgreSQL · SQL · Prisma · Supabase  
+**Infraestrutura e versionamento:** Docker · Kubernetes (K8s) · Linux · Git · GitHub  
+**Práticas de desenvolvimento:** SOLID · Clean Code · testes automatizados · CI · documentação  
+**IA aplicada:** orquestração de agentes com Codex, Claude Code e Muse Spark para dividir implementação, revisão de código e testes
 
 ## Como trabalho
 
 - Transformo regras de negócio em contratos e fluxos verificáveis.
 - Trato isolamento de dados, autorização, concorrência e idempotência como requisitos de arquitetura.
 - Documento decisões técnicas e mantenho o caminho de execução reproduzível.
-- Uso IA como ferramenta de apoio, com revisão crítica e validação por testes e execução real.
+- Orquestro agentes de IA para implementação, revisão de código e testes, sempre com revisão crítica e validação por execução real.
 
 ## Contato
 
