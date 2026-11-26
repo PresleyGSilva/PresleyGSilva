@@ -4,7 +4,7 @@
 
 Construo produtos SaaS, APIs e aplicações web com foco em segurança, regras de negócio, qualidade de código e experiência do usuário.
 
-[Portfólio](https://www.backendsolutions.site/) · [LinkedIn](https://www.linkedin.com/in/presleygoncalves/) · [E-mail](mailto:presleygs.1607@gmail.com)
+[Site profissional](https://connectsolutions.sbs/) · [LinkedIn](https://www.linkedin.com/in/presleygoncalves/) · [E-mail](mailto:presleygs.1607@gmail.com)
 
 > Backend & Full Stack Developer building secure, tested SaaS products with Go, TypeScript, PostgreSQL and React.
 
@@ -48,5 +48,5 @@ Todos os projetos acima incluem documentação de execução; os principais usam
 ## Contato
 
 - [LinkedIn](https://www.linkedin.com/in/presleygoncalves/)
-- [Portfólio](https://www.backendsolutions.site/)
+- [Site profissional](https://connectsolutions.sbs/)
 - [E-mail](mailto:presleygs.1607@gmail.com)
